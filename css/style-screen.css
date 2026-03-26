@@ -1,0 +1,33 @@
+#content{
+    padding: 20px;
+}
+
+#cover h1 {
+    font-family: 'Open Sans';
+}
+
+img{
+    max-width: 400px;
+}
+
+.button {
+    background-color: blueviolet;
+    padding: 12px;
+    color: black;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: brown;
+    text-decoration: underline;
+    border-radius: 12px;
+}
+
+img:hover {
+    border: 2px solid red;
+    border-radius: 12px;
+}
+
+body{
+    font-family: ca;
+}

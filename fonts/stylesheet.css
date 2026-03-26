@@ -1,0 +1,10 @@
+@font-face {
+		  font-family: 'Canela-Regular';
+		  src: url('Canela-Regular-Trial') format('woff');
+		  font-weight: normal;
+		  font-style: normal;
+		}
+		
+		body {
+		  font-family: 'Canela-Regular', sans-serif;
+		}
