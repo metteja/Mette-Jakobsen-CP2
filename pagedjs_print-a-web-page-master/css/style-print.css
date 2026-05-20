@@ -1,0 +1,350 @@
+/* Seitenformat */
+@page {
+    size: 10.8cm 18cm; 
+    margin-top: 22mm;  
+    margin-bottom: 26mm; 
+    background-color: #ffffff; 
+}  
+
+@page:left {
+    margin-left: 18mm;
+    margin-right: 14mm;
+    @top-left {
+        content: "Roald Dahl";
+        font-family: 'Georgia', serif;
+        font-size: 7.5pt;
+        font-style: italic;
+        color: #777;
+    }
+}
+
+@page:right {
+    margin-left: 14mm;
+    margin-right: 18mm; 
+    @top-right {
+        content: string(chapTitle);
+        font-family: 'Georgia', serif;
+        font-size: 7.5pt;
+        font-style: italic;
+        color: #777;
+    }
+}
+
+@page:blank {
+    @bottom-center { content: none; }
+    @top-left { content: none; }
+    @top-right { content: none; }
+}
+
+@page:first {
+    margin: 0;
+    background-color: rgb(95, 189, 214) !important;
+    background-color: device-cmyk(0.56, 0.12, 0.00, 0.16) !important;
+    @bottom-center { content: none; }
+    @top-left { content: none; }
+    @top-right { content: none; }
+}
+
+
+/*Seitenzahlen und Kolumnentitlel*/
+.pagedjs_margin-bottom-center {
+    width: 10.8cm !important; 
+    left: 0 !important;
+    right: 0 !important;
+    margin: 0 auto !important;
+    text-align: center !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    position: absolute !important;
+    bottom: 6mm !important; 
+    height: 10mm !important;
+}
+
+@page umbrella-page {
+    @bottom-center {
+        content: counter(page);
+        font-family: 'Roboto-Lokal', sans-serif;
+        font-weight: bold;
+        font-size: 9.5pt;
+        color: rgb(140, 198, 63) !important; 
+        color: device-cmyk(0.29, 0.00, 0.68, 0.22) !important;
+    }
+}
+
+@page umbrella-page:left {
+    margin-left: 18mm;
+    margin-right: 14mm;
+    }
+
+@page umbrella-page:right {
+    margin-left: 14mm;
+    margin-right: 18mm;
+}
+
+@page hitchhiker-page {
+    @bottom-center {
+        content: counter(page);
+        font-family: 'Roboto-Lokal', sans-serif;
+        font-weight: bold;
+        font-size: 9.5pt;
+        color: rgb(215, 0, 130) !important; 
+        color: device-cmyk(0.00, 1.00, 0.40, 0.16) !important;
+    }
+}
+@page hitchhiker-page:left { margin-left: 18mm; margin-right: 14mm; @top-left { content: "Roald Dahl"; font-family: 'Georgia', serif; font-size: 7.5pt; font-style: italic; color: #777; } }
+@page hitchhiker-page:right { margin-left: 14mm; margin-right: 18mm; @top-right { content: string(chapTitle); font-family: 'Georgia', serif; font-size: 7.5pt; font-style: italic; color: #777; } }
+
+
+/*Weichenstellung*/
+#umbrella { page: umbrella-page; }
+#hitchhiker { page: hitchhiker-page; }
+
+
+/*Covergestaltung*/
+@page:first {
+    margin: 0;
+    background-color: rgb(95, 189, 214) !important; 
+    background-color: device-cmyk(0.56, 0.12, 0.00, 0.16) !important;
+    @bottom-center { content: none; }
+    @top-left { content: none; }
+    @top-right { content: none; }
+}
+
+.welcome-section {
+    height: 100% !important;
+    width: 100% !important;
+    padding: 15mm 15mm 15mm 15mm !important; 
+    text-align: center !important;
+    box-sizing: border-box !important;
+    position: relative !important; 
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important; 
+    break-after: page !important;
+    page-break-after: always !important; 
+}
+
+/* Großer Autorenname – Jetzt im exakten Stil der Web-Version */
+.author-title {
+    color: rgb(255, 222, 23) !important; 
+    color: device-cmyk(0.00, 0.13, 0.91, 0.00) !important; 
+    font-family: 'Georgia', serif !important;
+    font-size: 2.8rem !important;
+    font-weight: 900 !important;
+    text-transform: uppercase !important;
+    line-height: 1 !important;
+    white-space: nowrap !important; 
+    letter-spacing: 0 !important; 
+    position: absolute !important;
+    left: 0 !important;
+    right: 0 !important;
+    top: 20mm !important;
+    width: 100% !important;
+    text-align: center !important;
+    margin: 0 !important; 
+    
+    /* FIX: Der harte, rötlich-magentafarbene Versatz-Schatten aus der Web-Ansicht */
+    text-shadow: 2px 2px 0px rgb(165, 32, 23) !important; 
+    transform: none !important; 
+}
+
+/* Bild */
+.author-img {
+    display: block !important; 
+    max-height: 52mm !important; 
+    width: auto !important;
+    object-fit: contain !important;
+    transform: none !important; 
+    filter: drop-shadow(3px 3px 4px rgba(0, 0, 0, 0.15)) !important; 
+    margin: 25mm auto 0 auto !important; 
+}
+
+/* Container Story-Titel */
+.cover-stories-container {
+    background: none !important;
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    width: 100% !important; 
+    margin-top: auto !important; 
+    margin-bottom: 5mm !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    display: block !important;
+    transform: none !important; 
+    text-align: center !important;
+}
+
+/* Trennstrich im harmonischen Off-White */
+.cover-stories-container::before {
+    content: "" !important;
+    display: block !important;
+    width: 30% !important;      
+    height: 2px !important;     
+    background-color: rgb(245, 242, 235) !important; 
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2) !important; 
+    margin: 15mm auto 10mm auto !important; 
+    opacity: 0.9 !important;
+}
+
+/* Titel-Gestaltung */
+.cover-story-title {
+    font-family: 'Georgia', serif !important;
+    font-size: 1.4rem !important;
+    font-weight: 900 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    margin: 0 !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.15) !important; 
+}
+
+/* Beide Titel im eleganten Off-White */
+.title-umbrella {
+    color: rgb(245, 242, 235) !important;
+    color: device-cmyk(0.00, 0.01, 0.04, 0.04) !important;
+}
+
+.title-hitchhiker {
+    color: rgb(245, 242, 235) !important;
+    color: device-cmyk(0.00, 0.01, 0.04, 0.04) !important;
+}
+
+/* "and" im knackigen Magenta */
+.cover-separator {
+    font-family: 'roboto', serif !important;
+    font-weight: bold !important;
+    font-size: 1.1rem !important; 
+    color: rgb(215, 0, 130) !important;
+    color: device-cmyk(0.00, 1.00, 0.40, 0.16) !important;
+    margin: 3mm 0 !important; 
+    display: block !important;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.15) !important;
+    text-transform: lowercase !important;
+}
+
+
+/*Kapitelgestaltung*/
+.story-content {
+    display: block !important;
+    break-before: right; 
+}
+
+.story-content h2 { 
+    string-set: chapTitle content(text); 
+    font-family: 'Georgia', serif;
+    font-size: 1.4rem;          
+    text-align: left; 
+    margin-top: 16mm; 
+    margin-bottom: 6mm; 
+    text-transform: uppercase; 
+    letter-spacing: 2px;
+    line-height: 1.3;
+    text-shadow: 2px 2px 0px rgb(255, 222, 23) !important;
+    text-shadow: 2px 2px 0px device-cmyk(0.00, 0.13, 0.91, 0.00) !important; /* CMYK Gelb Schatten */
+    color: rgb(140, 198, 63) !important; 
+    color: device-cmyk(0.29, 0.00, 0.68, 0.22) !important;
+    break-after: avoid;
+    display: block;
+    width: 100%;
+}
+
+#hitchhiker h2 { 
+    color: rgb(215, 0, 130) !important; 
+    color: device-cmyk(0.00, 1.00, 0.40, 0.16) !important;
+}
+
+
+/*Fließtext*/
+body {
+    background-color: #ffffff !important;
+    color: #2b2b2a !important;
+    font-family: 'Roboto-Lokal', sans-serif;
+    font-size: 9.5pt; 
+    line-height: 1.6;  
+}
+
+.story-text {
+    background: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.story-text p {
+    margin-top: 0;
+    margin-bottom: 4.5mm; 
+}
+
+
+/*Wörtliche Rede*/
+.highlight-quote {
+    font-style: normal; 
+    border-bottom: none !important; 
+    font-weight: 500; 
+}
+
+#umbrella .highlight-quote { 
+    color: rgb(58, 107, 1) !important; 
+    color: device-cmyk(0.46, 0.00, 0.99, 0.58) !important;
+}
+
+#hitchhiker .highlight-quote { 
+    color: rgb(138, 0, 80) !important; 
+    color: device-cmyk(0.00, 1.00, 0.42, 0.46) !important;
+}
+
+
+/*Hervorhebungen*/
+.pull-quote {
+    display: block;
+    font-family: 'Georgia', serif;
+    font-size: 0.95rem; 
+    font-style: italic;
+    line-height: 1.5;
+    margin: 8mm 6% 8mm 8%; 
+    padding-left: 5mm;
+    text-align: left;
+    break-inside: avoid; 
+}
+
+#umbrella .pull-quote { 
+    color: rgb(255, 141, 43) !important; 
+    color: device-cmyk(0.00, 0.45, 0.83, 0.00) !important;
+    border-left: 3px solid rgb(140, 198, 63); 
+    border-left: 3px solid device-cmyk(0.29, 0.00, 0.68, 0.22); 
+}
+
+#hitchhiker .pull-quote { 
+    color: rgb(140, 198, 63) !important; 
+    color: device-cmyk(0.29, 0.00, 0.68, 0.22) !important;
+    border-left: 3px solid rgb(215, 0, 130); 
+    border-left: 3px solid device-cmyk(0.00, 1.00, 0.40, 0.16); 
+}
+
+
+/*Web-Elemente ausblenden*/
+.back-link, 
+audio, 
+.story-btn, 
+.rain-wrapper, 
+#rain-canvas {
+    display: none !important;
+}
+
+/*Websperre aufheben*/
+@media print {
+    body, html {
+        overflow: visible !important; 
+        height: auto !important;
+    }
+    #umbrella, #hitchhiker, .story-content, .story-text {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+}
